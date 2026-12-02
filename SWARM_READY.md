@@ -29,6 +29,14 @@ Start with one writer. Add workers only for disjoint changes or independent expe
 
 The base above is an inspection snapshot, not a permanent working branch. Refresh the actual target branch, current issues, incumbent worker and applicable nested instructions before editing. Preserve unrelated changes and upstream/fork boundaries.
 
+## Upstream-first changes
+
+Before a nontrivial change, inspect the pinned dependency or upstream release and its known failures. Prefer a supported fix or reuse before custom code. For third-party additions, record the exact source and revision, license, required notices, and security findings.
+
+Trace queueing in [app.py](app.py) into [tasks.py](tasks.py), where checks fetch content, call screenshot and analysis adapters, and decide whether to notify. Follow the actual adapter imports and notification calls before changing them; an import alone does not prove the integration is runnable from the checkout.
+
+For a nontrivial defect, reproduce the failure first and have an independent verifier run the focused regression on the exact candidate. Use a local fixture page, generated screenshot, controlled analysis response, and fake notification sinks as applicable. Keep live sites, paid inference, and real sends out of these checks. Use only synthetic or redacted evidence in external research and source records; exclude private data, real captures, tokens, and destination URLs.
+
 ## Execution logic
 
 1. **Recover context.** Read the current issue, work order and last evidence-backed handoff. Keep useful work and the active worker. Record source commit, unresolved criteria and the next action; avoid repeating completed investigation.
