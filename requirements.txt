@@ -4,7 +4,7 @@ flask_cors==3.0.10
 apscheduler==3.10.4
 requests==2.31.0
 python-dotenv==1.0.1
-Pillow==10.2.0
+Pillow==13.0.0
 Jinja2==3.1.2
 email-validator==2.1.0.post1
 pyTelegramBotAPI==4.15.4
