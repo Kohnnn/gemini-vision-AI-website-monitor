@@ -2,7 +2,7 @@ flask==2.3.2
 flask_sqlalchemy==3.0.3
 flask_cors==3.0.10
 apscheduler==3.10.4
-requests==2.31.0
+requests==2.33.0
 python-dotenv==1.0.1
 Pillow==10.2.0
 Jinja2==3.1.2
